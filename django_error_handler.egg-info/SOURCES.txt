@@ -1,0 +1,13 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+django_error_handle/__init__.py
+django_error_handle/exceptions.py
+django_error_handle/messages.py
+django_error_handler.egg-info/PKG-INFO
+django_error_handler.egg-info/SOURCES.txt
+django_error_handler.egg-info/dependency_links.txt
+django_error_handler.egg-info/requires.txt
+django_error_handler.egg-info/top_level.txt
+tests/test_handlers.py
