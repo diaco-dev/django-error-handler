@@ -6,7 +6,7 @@ from rest_framework.exceptions import (
     UnsupportedMediaType
 )
 from rest_framework.response import Response
-from core.messages import get_error_message
+from django_error_handle.messages import get_error_message
 import logging
 
 logger = logging.getLogger(__name__)
